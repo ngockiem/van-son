@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vân Sơn Atelier — sơn kiến trúc cao cấp, bảng màu, sản phẩm và công trình mẫu.">
+  <title>Dự án — Vân Sơn Atelier</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <link href="assets/css/tailwind.css" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+<div id="demo-notice" class="relative z-40 bg-[#1e3a8a] text-white">
+  <div class="mx-auto flex max-w-[1320px] items-center justify-center gap-2 px-gutter-lg py-2.5 text-center md:gap-3 md:py-3">
+    <img src="assets/nk.svg" alt="NK làm web" width="44" height="21" class="nk-logo h-5 w-auto shrink-0 md:h-6" decoding="async">
+    <p class="font-body text-[12px] leading-5 md:text-[13px]">Đây là trang web mẫu — nội dung không có thực và là sản phẩm của <span class="font-semibold">NK làm web</span>.</p>
+  </div>
+</div>
+
+  <div class="min-h-[1024px] flex flex-col">
+    <div id="header-spacer" class="hidden" aria-hidden="true"></div>
+<header id="site-header" class="relative z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo bên trái -->
+        <a href="index.html" class="group/logo flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <svg viewBox="3.5 7 37.5 24.5" class="h-[40px] w-auto shrink-0 transition-transform duration-300 group-hover/logo:scale-105" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="vs-jade-0" x1="4" y1="8" x2="24" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#277E68"></stop>
+                <stop offset="100%" stop-color="#134639"></stop>
+              </linearGradient>
+              <linearGradient id="vs-jade2-0" x1="14" y1="12" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1D6352"></stop>
+                <stop offset="100%" stop-color="#0F382E"></stop>
+              </linearGradient>
+              <linearGradient id="vs-gold-0" x1="10" y1="10" x2="40" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FAD58C"></stop>
+                <stop offset="50%" stop-color="#C99B3B"></stop>
+                <stop offset="100%" stop-color="#8E4E15"></stop>
+              </linearGradient>
+            </defs>
+            <!-- Đỉnh sơn chính (nét cọ kiến trúc vươn cao) -->
+            <path d="M4 31L16.2 9.5C16.7 8.6 18 8.6 18.5 9.5L23.4 18.2L20.1 24L17.3 18.8L10.4 31H4Z" fill="url(#vs-jade-0)"></path>
+            <!-- Đỉnh sơn phụ & nét vát hiện đại -->
+            <path d="M18.8 31L26.4 17.5C26.9 16.6 28.2 16.6 28.7 17.5L36.4 31H30.1L27.5 26.2L24.8 31H18.8Z" fill="url(#vs-jade2-0)"></path>
+            <!-- Dải vân mây & vệt sơn ánh vàng kim uốn lượn mềm mại -->
+            <path d="M7.5 27.6C13.8 23.2 21.4 22.8 28.6 25.4C33.4 27.1 37.6 26.3 40.5 24.1C38.4 28.2 33.4 30.1 27.4 28.6C20.8 26.9 13.8 27.2 7.5 27.6Z" fill="url(#vs-gold-0)"></path>
+            <!-- Nhật ấn khoáng kim (giọt sắc tố tinh khiết trên đỉnh) -->
+            <circle cx="27.5" cy="10.2" r="2.6" fill="url(#vs-gold-0)"></circle>
+          </svg>
+          <div class="flex flex-col justify-between h-[40px] gap-1">
+            <span data-design-text-token="title-lg" class="font-title text-[26px] font-semibold text-on-surface tracking-[0.06em] uppercase leading-none">Vân Sơn</span>
+            <span class="font-label text-[10px] font-bold text-antique-gold-text tracking-[0.18em] uppercase leading-none">Sơn Kiến Trúc</span>
+          </div>
+        </a>
+
+        <!-- Menu giữa -->
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="san-pham.html" data-nav-key="san-pham" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Sản phẩm</span>
+          </a>
+          <a href="bang-mau.html" data-nav-key="bang-mau" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Bảng màu</span>
+          </a>
+          <a aria-current="page" href="#du-an-khong-gian" data-nav-key="du-an" class="nav-link-luxury is-active text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Dự án</span>
+          </a>
+          <a href="tinh-son.html" data-nav-key="tinh-son" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Tính sơn</span>
+          </a>
+          <!-- Sub-menu Về Vân Sơn: bản thân mục chính vẫn là link trực tiếp -->
+          <div class="relative nav-dropdown-trigger">
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" aria-haspopup="true" aria-expanded="false" class="nav-link-luxury inline-flex items-center gap-gutter-xs text-on-surface hover:text-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Về Vân Sơn</span>
+              <span class="material-symbols-outlined text-title-md nav-chevron" aria-hidden="true">expand_more</span>
+            </a>
+            <div class="nav-dropdown absolute left-0 top-full pt-3 z-50 min-w-[260px]">
+              <div class="nav-dropdown-panel bg-surface border border-outline-variant border-t-2 border-t-primary divide-y divide-outline-variant rounded overflow-hidden">
+                <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-on-surface hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">01</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Câu chuyện</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="showroom-dai-ly.html" data-nav-key="showroom" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-on-surface hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">02</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Showroom &amp; Đại lý</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="bao-hanh.html" data-nav-key="bao-hanh" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-on-surface hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">03</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Bảo hành</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Nút Tư vấn báo giá bên phải -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#lien-he" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-luxury btn-luxury-primary hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 bg-primary border border-primary text-on-primary rounded-sm uppercase tracking-widest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary overflow-hidden">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Liên hệ</span>
+            <span class="material-symbols-outlined text-title-md btn-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <button type="button" id="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden relative inline-flex items-center justify-center w-10 h-10 border border-outline-variant text-on-surface hover:border-primary transition-colors duration-state-change">
+            <span data-menu-icon-open class="material-symbols-outlined text-title-lg transition-all duration-300 ease-surface-enter" aria-hidden="true">menu</span>
+            <span data-menu-icon-close class="material-symbols-outlined text-title-lg absolute opacity-0 -rotate-90 scale-75 transition-all duration-300 ease-surface-enter" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu drawer -->
+      <div id="mobile-menu" aria-hidden="true" class="lg:hidden border-t border-outline-variant bg-surface px-gutter-lg py-gutter-lg rounded">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="san-pham.html" data-nav-key="san-pham" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Sản phẩm</span>
+          </a>
+          <a href="bang-mau.html" data-nav-key="bang-mau" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Bảng màu</span>
+          </a>
+          <a aria-current="page" href="#du-an-khong-gian" data-nav-key="du-an" class="py-gutter-xs border-b border-outline-variant text-primary rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Dự án</span>
+          </a>
+          <a href="tinh-son.html" data-nav-key="tinh-son" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Tính sơn</span>
+          </a>
+          <div class="flex flex-col gap-gutter-xs py-gutter-xs border-b border-outline-variant rounded">
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="font-label text-label-lg uppercase tracking-widest text-on-surface">
+              <span data-design-text-token="label-lg">Về Vân Sơn</span>
+            </a>
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="pl-gutter-md py-gutter-xs text-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Câu chuyện</span>
+            </a>
+            <a href="showroom-dai-ly.html" data-nav-key="showroom" class="pl-gutter-md py-gutter-xs text-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Showroom &amp; Đại lý</span>
+            </a>
+            <a href="bao-hanh.html" data-nav-key="bao-hanh" class="pl-gutter-md py-gutter-xs text-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Bảo hành</span>
+            </a>
+          </div>
+          <a href="#lien-he" class="btn-luxury btn-luxury-primary mt-gutter-sm inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md bg-primary border border-primary text-on-primary uppercase tracking-widest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Báo giá</span>
+            <span class="material-symbols-outlined text-title-md btn-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+<main id="du-an-khong-gian" class="flex-1 bg-surface">
+
+      <!-- 1. Tiêu đề tạp chí kiến trúc & Bộ lọc loại công trình -->
+      <section class="py-section border-b border-outline-variant bg-surface">
+        <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-6 h-px bg-antique-gold" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">
+                  Tạp chí không gian &amp; vật liệu
+                </span>
+              </div>
+              <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Dự án &amp; Cảm hứng không gian
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Khám phá các công trình kiến trúc đương đại sử dụng hệ sơn và vữa hiệu ứng Vân Sơn Atelier — chạm vào từng điểm đánh dấu trên ảnh để xem mã màu và dòng sơn thực tế cho tường và trần.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="relative aspect-[16/10] w-full overflow-hidden rounded border border-outline-variant bg-surface-container-low">
+                <img src="assets/images/project-thao-dien-hero.webp" alt="Không gian biệt thự nhiệt đới đương đại sử dụng hệ sơn khoáng Vân Sơn Atelier" class="w-full h-full object-cover">
+                <div class="absolute inset-x-0 bottom-0 h-1/2 pointer-events-none" style="background: linear-gradient(to top, rgba(22, 36, 31, 0.72) 0%, rgba(22, 36, 31, 0) 100%);" aria-hidden="true"></div>
+                <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="font-body text-[12px] font-light text-on-primary/95">Sắc độ thực tế dưới ánh sáng kiến trúc đương đại</span>
+                  <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">architecture</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bộ lọc theo loại công trình -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pt-gutter-lg border-t border-outline-variant rounded">
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Lọc theo loại công trình">
+              <button type="button" data-filter="Tất cả" aria-selected="true" class="project-filter-btn px-gutter-md py-gutter-sm bg-primary text-on-primary border border-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Tất cả</span>
+              </button>
+              <button type="button" data-filter="Biệt thự" aria-selected="false" class="project-filter-btn px-gutter-md py-gutter-sm bg-surface text-on-surface border border-outline-variant hover:border-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Biệt thự</span>
+              </button>
+              <button type="button" data-filter="Căn hộ cao cấp" aria-selected="false" class="project-filter-btn px-gutter-md py-gutter-sm bg-surface text-on-surface border border-outline-variant hover:border-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Căn hộ cao cấp</span>
+              </button>
+              <button type="button" data-filter="Khách sạn &amp; Resort" aria-selected="false" class="project-filter-btn px-gutter-md py-gutter-sm bg-surface text-on-surface border border-outline-variant hover:border-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Khách sạn &amp; Resort</span>
+              </button>
+              <button type="button" data-filter="Không gian thương mại" aria-selected="false" class="project-filter-btn px-gutter-md py-gutter-sm bg-surface text-on-surface border border-outline-variant hover:border-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Không gian thương mại</span>
+              </button>
+            </div>
+
+            <span id="project-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">
+              6 công trình tiêu biểu
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Lưới hiển thị hình ảnh công trình kích thước lớn bất đối xứng (Editorial Grid) -->
+      <section class="py-section bg-surface">
+        <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin">
+          <div id="projects-grid" class="columns-1 md:columns-2 gap-gutter-xl space-y-gutter-xl">
+
+            <!-- Project 1: Biệt thự (Khổ đứng cao Pinterest) -->
+            <article id="thao-dien" data-category="Biệt thự" data-title="Biệt thự Thảo Điền · TP.HCM" data-architect="Thiết kế: Atelier KTS Minh Khôi · 420 m²" data-wall="Trắng Ngà Vôi (NP OW 1002P) — Vân Sơn Siêu Lì Nội Thất" data-ceiling="Sứ Lụa Mờ (VS-0108) — Sơn Trần Khoáng Chất" data-summary="Không gian biệt thự nhiệt đới đón nắng sớm qua hệ cửa kính cao. Lớp sơn siêu lì giúp ánh sáng tản đều dịu mắt, giữ trọn vẻ tĩnh tại của đồ gỗ óc chó và đá tự nhiên." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project01-thao-dien.webp" alt="Phòng khách Biệt thự Thảo Điền sử dụng sơn Trắng Ngà Vôi" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <!-- Scrim tối ở đáy ảnh để chữ luôn đạt độ tương phản cao -->
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[34%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · NP OW 1002P</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Trắng Ngà Vôi · Siêu Lì</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · VS-0108</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Sứ Lụa Mờ</span>
+                  </div>
+                </div>
+
+                <!-- Text tối giản nổi trên đáy ảnh + nút Xem chi tiết hiện khi hover -->
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Biệt thự · TP.HCM</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Biệt thự Thảo Điền</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Biệt thự Thảo Điền" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Căn hộ cao cấp (Khổ ngang vừa) -->
+            <article id="thu-thiem" data-category="Căn hộ cao cấp" data-title="Penthouse Thủ Thiêm · TP.HCM" data-architect="Thiết kế: Nội thất An Gia · 260 m²" data-wall="Xanh Rêu Cổ (VS-0418) — Vân Sơn Bóng Ngọc Trai" data-ceiling="Kem Bơ Thảo Điền (VS-0204) — Vân Sơn Siêu Lì Nội Thất" data-summary="Căn hộ penthouse sử dụng mảng tường xanh rêu cổ làm nền tĩnh lặng cho phòng ngủ master, bề mặt ánh ngọc trai dịu nhẹ dễ lau chùi và bền màu." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project02-penhouse-thu-thiem.webp" alt="Penthouse Thủ Thiêm với tường Xanh Rêu Cổ" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[32%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · VS-0418</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Xanh Rêu Cổ · Ngọc Trai</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · VS-0204</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Kem Bơ · Siêu Lì</span>
+                  </div>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Căn hộ · Thủ Thiêm</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Penthouse Thủ Thiêm</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Penthouse Thủ Thiêm" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Không gian thương mại (Khổ dọc 3:4) -->
+            <article id="atelier-gallery" data-category="Không gian thương mại" data-title="Atelier Gallery &amp; Showroom · Quận 1" data-architect="Thiết kế: Studio D2 Architecture · 185 m²" data-wall="Xám Khói Bê Tông (VS-0614) — Vữa Hiệu Ứng Limewash" data-ceiling="Trắng Ngà Vôi (NP OW 1002P) — Vân Sơn Siêu Lì Nội Thất" data-summary="Không gian trưng bày kiến trúc với mảng tường vữa hiệu ứng thủ công tạo chiều sâu bề mặt dưới ánh đèn rọi bảo tàng, kết hợp trần phẳng lì tối giản." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project03-atelier-gallery.webp" alt="Atelier Gallery &amp; Showroom tại Quận 1" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[40%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · VS-0614</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Xám Khói · Limewash</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · NP OW 1002P</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Trắng Ngà · Siêu Lì</span>
+                  </div>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Thương mại · Quận 1</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Atelier Gallery</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Atelier Gallery &amp; Showroom" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Biệt thự (Khổ vuông 1:1) -->
+            <article id="an-phu" data-category="Biệt thự" data-title="Villa Vườn An Phú · Hà Nội" data-architect="Thiết kế: Kiến trúc Bắc Hà · 340 m²" data-wall="Lúa Mạch Nắng (VS-0212) — Vân Sơn Siêu Lì Nội Thất" data-ceiling="Trắng Ngà Vôi (NP OW 1002P) — Sơn Trần Khoáng Chất" data-summary="Biệt thự vườn với sắc vàng lúa mạch dịu ấm, kết hợp hệ trần trắng ngà giúp không gian phòng khách luôn thoáng rộng trong mọi mùa." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-square w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project04-villa.webp" alt="Villa Vườn An Phú Hà Nội" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[34%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · VS-0212</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Lúa Mạch Nắng · Siêu Lì</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · NP OW 1002P</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Trắng Ngà Vôi</span>
+                  </div>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Biệt thự · Hà Nội</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Villa Vườn An Phú</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Villa Vườn An Phú" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: Khách sạn & Resort (Khổ dọc 5:6) -->
+            <article id="sailing-cliff" data-category="Khách sạn &amp; Resort" data-title="Sailing Cliff Resort · Phú Quốc" data-architect="Thiết kế: Tropical Horizon Architects · 1.250 m²" data-wall="Cát Vôi Sa Mạc (VS-0115) — Vữa Khoáng Ngoại Thất" data-ceiling="Sứ Lụa Mờ (VS-0108) — Sơn Phủ Bảo Vệ Hơi Muối" data-summary="Sảnh đón khách hướng biển ứng dụng vữa khoáng chống hơi muối biển, giữ vẻ mộc mạc của đá vôi nhiệt đới dưới nắng chiều Phú Quốc." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-[5/6] w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project05-sailing-cliff-resort.webp" alt="Sảnh đón Sailing Cliff Resort Phú Quốc" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[38%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · VS-0115</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Cát Vôi · Vữa Khoáng</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · VS-0108</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Sứ Lụa · Chống Ẩm Mặn</span>
+                  </div>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Resort · Phú Quốc</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Sailing Cliff Resort</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Sailing Cliff Resort" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6: Căn hộ cao cấp (Khổ ngang 5:4) -->
+            <article id="tay-ho" data-category="Căn hộ cao cấp" data-title="Sky Residence Tây Hồ · Hà Nội" data-architect="Thiết kế: Westlake Living · 195 m²" data-wall="Đất Nung Hội An (VS-0722) — Vữa Hiệu Ứng Thủ Công" data-ceiling="Trắng Ngà Vôi (NP OW 1002P) — Vân Sơn Siêu Lì Nội Thất" data-summary="Mảng tường điểm nhấn tông đất nung thủ công tạo sự ấm áp cho không gian sinh hoạt chung, cân bằng cùng hệ trần sáng khoáng đạt." class="project-card break-inside-avoid group cursor-pointer scroll-mt-28">
+              <div class="relative aspect-[5/4] w-full overflow-hidden bg-surface-container-low border border-outline-variant rounded">
+                <img src="assets/images/project06-sky-residence.webp" alt="Sky Residence Tây Hồ Hà Nội" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+                <div class="absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" style="background: linear-gradient(to top, rgba(26, 26, 26, 0.94) 0%, rgba(26, 26, 26, 0.72) 48%, rgba(26, 26, 26, 0) 100%);" aria-hidden="true"></div>
+
+                <!-- Hotspot 1: Tường -->
+                <div class="absolute left-[8%] top-[32%] z-10 flex items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-surface/95 border border-primary px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">TƯỜNG · VS-0722</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Đất Nung · Vữa Hiệu Ứng</span>
+                  </div>
+                </div>
+
+                <!-- Hotspot 2: Trần -->
+                <div class="hidden sm:flex absolute right-[6%] top-[8%] z-10 items-center gap-gutter-xs">
+                  <span class="w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface shrink-0" aria-hidden="true"></span>
+                  <div class="bg-primary/95 text-on-primary border border-accent px-gutter-sm py-gutter-xs flex flex-col">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent">TRẦN · NP OW 1002P</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-primary">Trắng Ngà · Siêu Lì</span>
+                  </div>
+                </div>
+
+                <div class="absolute inset-x-0 bottom-0 z-10 p-gutter-xl flex items-end justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-primary whitespace-nowrap">Căn hộ · Tây Hồ</span>
+                    <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary truncate">Sky Residence Tây Hồ</h2>
+                  </div>
+                  <button type="button" aria-label="Xem chi tiết Sky Residence Tây Hồ" class="open-project-btn btn-luxury btn-luxury-outline shrink-0 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface/95 text-on-surface border border-accent uppercase tracking-widest opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 focus-visible:opacity-100 focus-visible:translate-y-0 transition-all duration-500 ease-out">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Xem chi tiết</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+<!-- Modal Chi tiết công trình (Tạp chí kiến trúc: Ảnh + Bảng phối màu + Sản phẩm + Lý do) -->
+    <div id="project-modal" class="hidden fixed inset-0 z-50 bg-primary/80 flex items-center justify-center p-gutter-md md:p-gutter-xl" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <div class="project-modal-dialog bg-surface border border-primary rounded overflow-hidden max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Cột trái: Ảnh công trình lớn (lấp đầy chiều cao) + Bảng phối màu vật liệu thực tế -->
+        <div class="lg:col-span-5 bg-surface-container-low border-b lg:border-b-0 lg:border-r border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex-1 flex flex-col gap-gutter-sm min-h-0">
+            <div class="modal-image-frame flex-1 min-h-[260px] lg:min-h-[380px] w-full relative overflow-hidden border border-outline-variant bg-surface rounded">
+              <img id="modal-project-img" src="assets/images/project01-thao-dien.webp" alt="Hình ảnh công trình kiến trúc" class="modal-swap-img absolute inset-0 w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+            </div>
+            <span id="modal-project-arch" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant shrink-0">
+              Thiết kế: Atelier KTS Minh Khôi · 420 m²
+            </span>
+          </div>
+
+          <!-- Bảng phối màu thực tế (ấn để hoán đổi với ảnh lớn bên trên) -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant shrink-0">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">
+                Bảng phối màu công trình
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+                Chạm ảnh để xem lớn
+              </span>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" data-swatch-slot="0" class="modal-swatch-card text-left bg-surface border border-outline-variant p-gutter-xs flex flex-col gap-gutter-xs rounded overflow-hidden cursor-pointer transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="modal-image-frame aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low">
+                  <img id="modal-swatch-1-img" src="assets/images/swatch-np-ow-1002p.webp" alt="Mẫu màu tường chính" class="modal-swap-img w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+                </div>
+                <span id="modal-swatch-1-code" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface truncate w-full">NP OW 1002P</span>
+                <span id="modal-swatch-1-name" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant truncate w-full">Tường chính</span>
+              </button>
+              <button type="button" data-swatch-slot="1" class="modal-swatch-card text-left bg-surface border border-outline-variant p-gutter-xs flex flex-col gap-gutter-xs rounded overflow-hidden cursor-pointer transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="modal-image-frame aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low">
+                  <img id="modal-swatch-2-img" src="assets/images/swatch-vs-0108.webp" alt="Mẫu màu trần" class="modal-swap-img w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+                </div>
+                <span id="modal-swatch-2-code" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface truncate w-full">VS-0108</span>
+                <span id="modal-swatch-2-name" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant truncate w-full">Hệ trần</span>
+              </button>
+              <button type="button" data-swatch-slot="2" class="modal-swatch-card text-left bg-surface border border-outline-variant p-gutter-xs flex flex-col gap-gutter-xs rounded overflow-hidden cursor-pointer transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="modal-image-frame aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low">
+                  <img id="modal-swatch-3-img" src="assets/images/swatch-vs-0905.webp" alt="Chất liệu phối hợp" class="modal-swap-img w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+                </div>
+                <span id="modal-swatch-3-code" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface truncate w-full">VS-0905</span>
+                <span id="modal-swatch-3-name" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant truncate w-full">Điểm nhấn</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột phải: Tiêu đề + Lý do lựa chọn + Sản phẩm đã sử dụng -->
+        <div class="lg:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg justify-between">
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex items-start justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span id="modal-project-cat" data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">Biệt thự</span>
+                <h2 id="modal-project-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Biệt thự Thảo Điền · TP.HCM</h2>
+              </div>
+              <button type="button" id="close-project-modal" aria-label="Đóng hộp thoại" class="shrink-0 inline-flex items-center justify-center w-10 h-10 border border-outline-variant bg-surface text-on-surface rounded-sm hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+              </button>
+            </div>
+
+            <!-- Lý do lựa chọn hệ sơn & sắc độ -->
+            <div class="flex flex-col gap-gutter-xs border-l-2 border-antique-gold pl-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">
+                Lý do lựa chọn hệ sơn &amp; sắc độ
+              </span>
+              <p id="modal-project-summary" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty"></p>
+            </div>
+
+            <!-- Sản phẩm đã sử dụng (Ảnh trên, chữ dưới, hai card cao bằng nhau) -->
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-surface">
+                Sản phẩm sử dụng trong công trình
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+                <div class="h-full bg-surface-container-low border border-outline-variant flex flex-col rounded overflow-hidden">
+                  <div class="modal-image-frame aspect-[4/3] w-full overflow-hidden bg-surface border-b border-outline-variant shrink-0">
+                    <img id="modal-prod-1-img" src="assets/images/warranty-interior-matte.webp" alt="Sản phẩm sơn tường" class="w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+                  </div>
+                  <div class="p-gutter-md flex-1 flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">Hệ sơn tường</span>
+                    <span id="modal-project-wall" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty"></span>
+                  </div>
+                </div>
+
+                <div class="h-full bg-surface-container-low border border-outline-variant flex flex-col rounded overflow-hidden">
+                  <div class="modal-image-frame aspect-[4/3] w-full overflow-hidden bg-surface border-b border-outline-variant shrink-0">
+                    <img id="modal-prod-2-img" src="assets/images/project-modal-primer.webp" alt="Sản phẩm sơn trần" class="w-full h-full object-cover">
+              <span class="modal-image-skeleton" aria-hidden="true"></span>
+                  </div>
+                  <div class="p-gutter-md flex-1 flex flex-col gap-gutter-xs min-w-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">Hệ sơn trần</span>
+                    <span id="modal-project-ceiling" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-outline-variant flex items-center">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+              Hồ sơ vật liệu Vân Sơn Atelier
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer tinh gọn (Shell parity toàn hệ thống) -->
+<footer id="dai-ly" class="bg-primary text-on-primary border-t border-antique-gold">
+      <div id="lien-he" class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary tracking-wider uppercase">Vân Sơn Atelier</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Nghệ thuật sơn kiến trúc Việt Nam</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm text-outline-variant mt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Showroom TP.HCM: 42 Xuân Thủy, Thảo Điền</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Showroom Hà Nội: 18 Lý Thường Kiệt, Hoàn Kiếm</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">call</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">1900 6889 — 090 388 6889</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">atelier@vansonpaint.vn</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">Đăng ký trở thành đại lý</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline-variant text-pretty">
+              Nhận bộ mẫu vật liệu thực tế, chính sách chiết khấu showroom và hỗ trợ kỹ thuật pha màu từ đội ngũ Vân Sơn.
+            </p>
+            <form id="dealer-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input id="dealer-email" type="text" aria-label="Email hoặc số điện thoại liên hệ" placeholder="Số điện thoại hoặc Email..." class="flex-1 bg-surface text-on-surface border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md rounded-sm focus:border-accent focus:ring-0">
+              <button type="submit" class="btn-luxury btn-luxury-accent px-gutter-lg py-gutter-sm bg-accent border border-accent text-on-accent rounded-sm uppercase tracking-widest shrink-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Đăng ký</span>
+              </button>
+            </form>
+            <p id="dealer-feedback" class="hidden font-body text-body-md text-accent" role="status"></p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-md md:items-end md:text-right">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">Tư vấn trực tiếp</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline-variant text-pretty">
+              Kết nối chuyên gia phối màu &amp; nhận bảng giá dự toán nhanh qua Zalo Official Account.
+            </p>
+            <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-outline inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md border border-accent text-accent rounded-sm uppercase tracking-widest overflow-hidden">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Kết nối Zalo OA</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-outline-variant">
+          <span data-design-text-token="body-md" class="font-body text-body-md">© 2026 Vân Sơn Atelier. Bảo lưu mọi quyền.</span>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="bao-hanh.html" class="hover:text-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Chính sách bảo hành</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<button id="back-to-top-btn" type="button" aria-label="Lên đầu trang" title="Lên đầu trang" class="btn-luxury btn-luxury-primary fixed bottom-7 right-7 z-40 w-11 h-11 bg-primary/95 text-on-primary rounded-sm flex items-center justify-center backdrop-blur-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+</button>
+
+  <script src="assets/js/product-data.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/du-an.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vân Sơn Atelier — sơn kiến trúc cao cấp, bảng màu, sản phẩm và công trình mẫu.">
+  <title>Hệ thống Showroom &amp; Đại lý — Vân Sơn Atelier</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <link href="assets/css/tailwind.css" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+<div id="demo-notice" class="relative z-40 bg-[#1e3a8a] text-white">
+  <div class="mx-auto flex max-w-[1320px] items-center justify-center gap-2 px-gutter-lg py-2.5 text-center md:gap-3 md:py-3">
+    <img src="assets/nk.svg" alt="NK làm web" width="44" height="21" class="nk-logo h-5 w-auto shrink-0 md:h-6" decoding="async">
+    <p class="font-body text-[12px] leading-5 md:text-[13px]">Đây là trang web mẫu — nội dung không có thực và là sản phẩm của <span class="font-semibold">NK làm web</span>.</p>
+  </div>
+</div>
+
+  <div class="min-h-[1024px] flex flex-col">
+    <div id="header-spacer" class="hidden" aria-hidden="true"></div>
+<header id="site-header" class="relative z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo bên trái -->
+        <a href="index.html" class="group/logo flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <svg viewBox="3.5 7 37.5 24.5" class="h-[40px] w-auto shrink-0 transition-transform duration-300 group-hover/logo:scale-105" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="vs-jade-0" x1="4" y1="8" x2="24" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#277E68"></stop>
+                <stop offset="100%" stop-color="#134639"></stop>
+              </linearGradient>
+              <linearGradient id="vs-jade2-0" x1="14" y1="12" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1D6352"></stop>
+                <stop offset="100%" stop-color="#0F382E"></stop>
+              </linearGradient>
+              <linearGradient id="vs-gold-0" x1="10" y1="10" x2="40" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FAD58C"></stop>
+                <stop offset="50%" stop-color="#C99B3B"></stop>
+                <stop offset="100%" stop-color="#8E4E15"></stop>
+              </linearGradient>
+            </defs>
+            <!-- Đỉnh sơn chính (nét cọ kiến trúc vươn cao) -->
+            <path d="M4 31L16.2 9.5C16.7 8.6 18 8.6 18.5 9.5L23.4 18.2L20.1 24L17.3 18.8L10.4 31H4Z" fill="url(#vs-jade-0)"></path>
+            <!-- Đỉnh sơn phụ & nét vát hiện đại -->
+            <path d="M18.8 31L26.4 17.5C26.9 16.6 28.2 16.6 28.7 17.5L36.4 31H30.1L27.5 26.2L24.8 31H18.8Z" fill="url(#vs-jade2-0)"></path>
+            <!-- Dải vân mây & vệt sơn ánh vàng kim uốn lượn mềm mại -->
+            <path d="M7.5 27.6C13.8 23.2 21.4 22.8 28.6 25.4C33.4 27.1 37.6 26.3 40.5 24.1C38.4 28.2 33.4 30.1 27.4 28.6C20.8 26.9 13.8 27.2 7.5 27.6Z" fill="url(#vs-gold-0)"></path>
+            <!-- Nhật ấn khoáng kim (giọt sắc tố tinh khiết trên đỉnh) -->
+            <circle cx="27.5" cy="10.2" r="2.6" fill="url(#vs-gold-0)"></circle>
+          </svg>
+          <div class="flex flex-col justify-between h-[40px] gap-1">
+            <span data-design-text-token="title-lg" class="font-title text-[26px] font-semibold text-on-surface tracking-[0.06em] uppercase leading-none">Vân Sơn</span>
+            <span class="font-label text-[10px] font-bold text-antique-gold-text tracking-[0.18em] uppercase leading-none">Sơn Kiến Trúc</span>
+          </div>
+        </a>
+
+        <!-- Menu giữa -->
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="san-pham.html" data-nav-key="san-pham" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Sản phẩm</span>
+          </a>
+          <a href="bang-mau.html" data-nav-key="bang-mau" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Bảng màu</span>
+          </a>
+          <a href="du-an.html" data-nav-key="du-an" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Dự án</span>
+          </a>
+          <a href="tinh-son.html" data-nav-key="tinh-son" class="nav-link-luxury text-on-surface hover:text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Tính sơn</span>
+          </a>
+          <!-- Sub-menu Về Vân Sơn: bản thân mục chính vẫn là link trực tiếp -->
+          <div class="relative nav-dropdown-trigger">
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" aria-haspopup="true" aria-expanded="false" class="nav-link-luxury inline-flex items-center gap-gutter-xs text-on-surface hover:text-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Về Vân Sơn</span>
+              <span class="material-symbols-outlined text-title-md nav-chevron" aria-hidden="true">expand_more</span>
+            </a>
+            <div class="nav-dropdown absolute left-0 top-full pt-3 z-50 min-w-[260px]">
+              <div class="nav-dropdown-panel bg-surface border border-outline-variant border-t-2 border-t-primary divide-y divide-outline-variant rounded overflow-hidden">
+                <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-on-surface hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">01</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Câu chuyện</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a aria-current="page" href="#he-thong-showroom" data-nav-key="showroom" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-primary hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">02</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Showroom &amp; Đại lý</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="bao-hanh.html" data-nav-key="bao-hanh" class="nav-sub-item flex items-center justify-between gap-gutter-md px-gutter-md py-3.5 text-on-surface hover:bg-surface-container-low hover:text-primary">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text tabular-nums">03</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Bảo hành</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md nav-sub-arrow text-primary" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Nút Tư vấn báo giá bên phải -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#lien-he" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-luxury btn-luxury-primary hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 bg-primary border border-primary text-on-primary rounded-sm uppercase tracking-widest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary overflow-hidden">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Liên hệ</span>
+            <span class="material-symbols-outlined text-title-md btn-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <button type="button" id="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden relative inline-flex items-center justify-center w-10 h-10 border border-outline-variant text-on-surface hover:border-primary transition-colors duration-state-change">
+            <span data-menu-icon-open class="material-symbols-outlined text-title-lg transition-all duration-300 ease-surface-enter" aria-hidden="true">menu</span>
+            <span data-menu-icon-close class="material-symbols-outlined text-title-lg absolute opacity-0 -rotate-90 scale-75 transition-all duration-300 ease-surface-enter" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu drawer -->
+      <div id="mobile-menu" aria-hidden="true" class="lg:hidden border-t border-outline-variant bg-surface px-gutter-lg py-gutter-lg rounded">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="san-pham.html" data-nav-key="san-pham" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Sản phẩm</span>
+          </a>
+          <a href="bang-mau.html" data-nav-key="bang-mau" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Bảng màu</span>
+          </a>
+          <a href="du-an.html" data-nav-key="du-an" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Dự án</span>
+          </a>
+          <a href="tinh-son.html" data-nav-key="tinh-son" class="py-gutter-xs border-b border-outline-variant text-on-surface rounded">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Tính sơn</span>
+          </a>
+          <div class="flex flex-col gap-gutter-xs py-gutter-xs border-b border-outline-variant rounded">
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="font-label text-label-lg uppercase tracking-widest text-on-surface">
+              <span data-design-text-token="label-lg">Về Vân Sơn</span>
+            </a>
+            <a href="gioi-thieu.html" data-nav-key="gioi-thieu" class="pl-gutter-md py-gutter-xs text-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Câu chuyện</span>
+            </a>
+            <a aria-current="page" href="#he-thong-showroom" data-nav-key="showroom" class="pl-gutter-md py-gutter-xs text-primary">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Showroom &amp; Đại lý</span>
+            </a>
+            <a href="bao-hanh.html" data-nav-key="bao-hanh" class="pl-gutter-md py-gutter-xs text-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Bảo hành</span>
+            </a>
+          </div>
+          <a href="#lien-he" class="btn-luxury btn-luxury-primary mt-gutter-sm inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md bg-primary border border-primary text-on-primary uppercase tracking-widest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Báo giá</span>
+            <span class="material-symbols-outlined text-title-md btn-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+<main id="he-thong-showroom" class="flex-1 bg-surface">
+
+      <!-- 1. Tiêu đề & Thanh tìm kiếm địa điểm + Bộ lọc Tỉnh/Thành phố, Quận/Huyện -->
+      <section class="py-section border-b border-outline-variant bg-surface">
+        <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-6 h-px bg-antique-gold" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-antique-gold-text">
+                  Mạng lưới phân phối chính hãng
+                </span>
+              </div>
+              <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Hệ thống Showroom &amp; Đại lý ủy quyền
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Tìm kiếm showroom trải nghiệm mẫu bảng thực tế và đại lý trang bị máy pha màu tự động chính hãng Vân Sơn Atelier trên toàn quốc.
+              </p>
+              <div class="pt-gutter-xs flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+                <span id="dealer-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">
+                  7 điểm phân phối &amp; kho vận
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="relative aspect-[16/10] w-full overflow-hidden rounded border border-outline-variant bg-surface-container-low">
+                <img src="assets/images/showroom-consultant.webp" alt="Chuyên viên tư vấn Vân Sơn Atelier giới thiệu bảng mẫu vật liệu và pha màu tại Showroom Việt Nam" class="w-full h-full object-cover">
+                <div class="absolute inset-x-0 bottom-0 h-1/2 pointer-events-none" style="background: linear-gradient(to top, rgba(22, 36, 31, 0.72) 0%, rgba(22, 36, 31, 0) 100%);" aria-hidden="true"></div>
+                <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="font-body text-[12px] font-light text-on-primary/95">Không gian trải nghiệm bảng mẫu &amp; pha màu</span>
+                  <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">palette</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bộ lọc Tỉnh/Thành phố & Quận/Huyện cân đối (custom dropdown không lệch vị trí) -->
+          <div class="bg-surface-container-low border border-outline-variant p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end rounded">
+            <!-- Bộ lọc 1: Tỉnh / Thành phố -->
+            <div class="md:col-span-5 flex flex-col gap-gutter-xs relative" id="city-dropdown">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-surface">
+                Tỉnh / Thành phố
+              </span>
+              <button type="button" id="city-trigger" aria-haspopup="listbox" aria-expanded="false" class="h-11 w-full bg-surface text-on-surface border border-outline-variant hover:border-primary px-gutter-md flex items-center justify-between gap-gutter-sm font-body text-body-md rounded-sm transition-colors duration-state-change">
+                <span id="city-selected-label" class="truncate">Tất cả Tỉnh / Thành phố</span>
+                <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="city-menu" role="listbox" aria-label="Chọn Tỉnh hoặc Thành phố" class="hidden absolute left-0 right-0 top-full mt-1 z-40 bg-surface border border-primary divide-y divide-outline-variant rounded overflow-hidden shadow-lg">
+                <li>
+                  <button type="button" data-value="Tất cả" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface-container-low text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    Tất cả Tỉnh / Thành phố
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-value="TP. Hồ Chí Minh" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    TP. Hồ Chí Minh
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-value="Bình Dương" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    Bình Dương
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-value="Hà Nội" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    Hà Nội
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-value="Đà Nẵng" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    Đà Nẵng
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-value="Cần Thơ" class="city-option w-full text-left px-gutter-md py-gutter-sm font-body text-body-md bg-surface text-on-surface hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    Cần Thơ
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Bộ lọc 2: Quận / Huyện -->
+            <div class="md:col-span-5 flex flex-col gap-gutter-xs relative" id="district-dropdown">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-surface">
+                Quận / Huyện
+              </span>
+              <button type="button" id="district-trigger" aria-haspopup="listbox" aria-expanded="false" class="h-11 w-full bg-surface text-on-surface border border-outline-variant hover:border-primary px-gutter-md flex items-center justify-between gap-gutter-sm font-body text-body-md rounded-sm transition-colors duration-state-change">
+                <span id="district-selected-label" class="truncate">Tất cả Quận / Huyện</span>
+                <span class="material-symbols-outlined text-title-md text-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="district-menu" role="listbox" aria-label="Chọn Quận hoặc Huyện" class="hidden absolute left-0 right-0 top-full mt-1 z-40 bg-surface border border-primary divide-y divide-outline-variant rounded overflow-hidden shadow-lg">
+              </ul>
+            </div>
+
+            <!-- Nút Đặt lại cùng chiều cao h-11 cân đối -->
+            <div class="md:col-span-2 flex items-center">
+              <button type="button" id="reset-filters-btn" title="Đặt lại bộ lọc" class="btn-luxury btn-luxury-secondary h-11 w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md border border-outline-variant bg-surface text-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Đặt lại</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Giao diện chia 2 phần: Danh sách đại lý (Trái) & Bản đồ Việt Nam tương tác (Phải) -->
+      <section class="py-section bg-surface">
+        <div class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Cột trái: Danh sách thẻ đại lý ủy quyền -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md" id="dealer-list">
+
+            <!-- Showroom 1 -->
+            <article data-id="hcm-thaodien" data-city="TP. Hồ Chí Minh" data-district="TP. Thủ Đức" data-name="Vân Sơn Atelier Thảo Điền" data-address="42 Xuân Thủy, Phường An Khánh, TP. Hồ Chí Minh" data-old-address="42 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP.HCM" data-hours="08:00 – 19:30 · Thứ 2 – Chủ Nhật" data-phone="028 3898 6889" data-x="55" data-y="75" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=42+Xuan+Thuy+Thao+Dien+Thu+Duc+Ho+Chi+Minh" class="dealer-card cursor-pointer bg-surface-container-low border border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-antique-gold-tint border border-antique-gold text-antique-gold-text rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">palette</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Có máy pha màu tự động</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">TP. HỒ CHÍ MINH · FLAGSHIP</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Vân Sơn Atelier Thảo Điền</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">42 Xuân Thủy, Phường An Khánh, TP. Hồ Chí Minh</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 42 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP.HCM</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">08:00 – 19:30 · Thứ 2 – Chủ Nhật</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">028 3898 6889</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Showroom 2 -->
+            <article data-id="hcm-q7" data-city="TP. Hồ Chí Minh" data-district="Quận 7" data-name="Showroom Phú Mỹ Hưng — Nam Sài Gòn" data-address="108 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh" data-old-address="108 Nguyễn Lương Bằng, Tân Phú, Quận 7, TP.HCM" data-hours="08:00 – 18:30 · Thứ 2 – Thứ 7" data-phone="028 5412 8899" data-x="53" data-y="78" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=108+Nguyen+Luong+Bang+Quan+7+Ho+Chi+Minh" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-surface-container border border-outline-variant text-on-surface-variant rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">layers</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Trưng bày bảng mẫu thực tế</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">TP. HỒ CHÍ MINH · QUẬN 7</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Showroom Phú Mỹ Hưng</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">108 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 108 Nguyễn Lương Bằng, Tân Phú, Quận 7, TP.HCM</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">08:00 – 18:30 · Thứ 2 – Thứ 7</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">028 5412 8899</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Showroom 3 -->
+            <article data-id="hn-hoankiem" data-city="Hà Nội" data-district="Hoàn Kiếm" data-name="Vân Sơn Atelier Lý Thường Kiệt" data-address="18 Lý Thường Kiệt, Phường Cửa Nam, Hà Nội" data-old-address="18 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội" data-hours="08:30 – 19:00 · Thứ 2 – Chủ Nhật" data-phone="024 3942 6889" data-x="46" data-y="21" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=18+Ly+Thuong+Kiet+Hoan+Kiem+Ha+Noi" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-antique-gold-tint border border-antique-gold text-antique-gold-text rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">palette</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Có máy pha màu tự động</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">HÀ NỘI · FLAGSHIP</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Vân Sơn Atelier Hoàn Kiếm</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">18 Lý Thường Kiệt, Phường Cửa Nam, Hà Nội</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 18 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">08:30 – 19:00 · Thứ 2 – Chủ Nhật</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">024 3942 6889</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Showroom 4 -->
+            <article data-id="hn-caugiay" data-city="Hà Nội" data-district="Cầu Giấy" data-name="Đại lý Kiến Trúc An Phát" data-address="66 Trần Thái Tông, Phường Cầu Giấy, Hà Nội" data-old-address="66 Trần Thái Tông, Dịch Vọng, Cầu Giấy, Hà Nội" data-hours="07:30 – 18:00 · Thứ 2 – Thứ 7" data-phone="024 3795 4568" data-x="43" data-y="19" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=66+Tran+Thai+Tong+Cau+Giay+Ha+Noi" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-surface-container border border-outline-variant text-on-surface-variant rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">inventory_2</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Phân phối sơn nguyên thùng</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">HÀ NỘI · CẦU GIẤY</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Đại lý Kiến Trúc An Phát</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">66 Trần Thái Tông, Phường Cầu Giấy, Hà Nội</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 66 Trần Thái Tông, Dịch Vọng, Cầu Giấy, Hà Nội</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">07:30 – 18:00 · Thứ 2 – Thứ 7</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">024 3795 4568</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Showroom 5 -->
+            <article data-id="dn-haichau" data-city="Đà Nẵng" data-district="Hải Châu" data-name="Showroom Miền Trung — Bạch Đằng" data-address="112 Bạch Đằng, Phường Hải Châu, TP. Đà Nẵng" data-old-address="112 Bạch Đằng, Hải Châu, Đà Nẵng" data-hours="08:00 – 18:30 · Thứ 2 – Chủ Nhật" data-phone="0236 388 6889" data-x="59" data-y="47" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=112+Bach+Dang+Hai+Chau+Da+Nang" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-antique-gold-tint border border-antique-gold text-antique-gold-text rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">palette</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Có máy pha màu tự động</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">ĐÀ NẴNG · HẢI CHÂU</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Showroom Đà Nẵng Atelier</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">112 Bạch Đằng, Phường Hải Châu, TP. Đà Nẵng</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 112 Bạch Đằng, Hải Châu, Đà Nẵng</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">08:00 – 18:30 · Thứ 2 – Chủ Nhật</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">0236 388 6889</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Showroom 6 -->
+            <article data-id="ct-ninhkieu" data-city="Cần Thơ" data-district="Ninh Kiều" data-name="Đại lý Ủy Quyền Tây Đô" data-address="25 Đại lộ Hòa Bình, Phường Ninh Kiều, TP. Cần Thơ" data-old-address="25 Đại lộ Hòa Bình, Ninh Kiều, Cần Thơ" data-hours="07:30 – 18:00 · Thứ 2 – Thứ 7" data-phone="0292 381 6889" data-x="46" data-y="82" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=25+Dai+Lo+Hoa+Binh+Ninh+Kieu+Can+Tho" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-surface-container border border-outline-variant text-on-surface-variant rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">layers</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Tư vấn &amp; mẫu thực tế</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">CẦN THƠ · NINH KIỀU</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Đại lý Ủy Quyền Tây Đô</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">25 Đại lộ Hòa Bình, Phường Ninh Kiều, TP. Cần Thơ</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: 25 Đại lộ Hòa Bình, Ninh Kiều, Cần Thơ</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">07:30 – 18:00 · Thứ 2 – Thứ 7</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">0292 381 6889</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-primary bg-surface text-on-surface">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">chat</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Nhắn Zalo</span>
+                </a>
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Kho vận Bình Dương -->
+            <article data-id="bd-thuanan" data-city="Bình Dương" data-district="TP. Thuận An" data-name="Trung tâm Kho vận Vân Sơn — Bình Dương" data-address="Lô D4, KCN VSIP I, Phường Bình Hòa, TP. Hồ Chí Minh" data-old-address="Lô D4, KCN VSIP I, TP. Thuận An, Bình Dương" data-hours="08:00 – 17:00 · Thứ 2 – Thứ 6" data-phone="0274 376 6889" data-x="56.2" data-y="73.2" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=VSIP+1+Thuan+An+Binh+Duong" class="dealer-card cursor-pointer bg-surface border border-outline-variant hover:border-primary p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change rounded overflow-hidden">
+              <div class="flex flex-col items-start gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-surface-container border border-outline-variant text-on-surface-variant rounded-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">warehouse</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Kho lưu trữ &amp; điều phối</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text mt-1">BÌNH DƯƠNG · KHO TRUNG TÂM</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Trung tâm Kho vận Bình Dương</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs text-on-surface-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Lô D4, KCN VSIP I, Phường Bình Hòa, TP. Hồ Chí Minh</span>
+                    <span class="font-body text-[12px] font-light text-on-surface-variant">Địa chỉ cũ: Lô D4, KCN VSIP I, TP. Thuận An, Bình Dương</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">08:00 – 17:00 · Thứ 2 – Thứ 6</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-on-surface">0274 376 6889</span>
+                </div>
+              </div>
+
+              <div class="bg-surface-container-low border-l-2 border-antique-gold px-gutter-md py-gutter-sm rounded-r-sm flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-antique-gold-text text-title-md shrink-0 mt-0.5" aria-hidden="true">info</span>
+                <p class="font-body text-[13px] font-light text-on-surface-variant leading-relaxed">
+                  Khu vực kho vận không mở cửa tham quan tự do. Quý đối tác hoặc khách hàng có nhu cầu khảo sát, nhận hàng số lượng lớn hoặc tham dự sự kiện kỹ thuật vui lòng liên hệ đặt lịch hẹn trước.
+                </p>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm rounded">
+                <button type="button" class="focus-map-btn btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+                  <span class="font-body text-[11px] font-medium uppercase tracking-wider">Chỉ đường</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Empty state khi lọc không khớp -->
+            <div id="dealer-empty" class="hidden bg-surface-container-low border border-outline-variant p-gutter-xl text-center flex flex-col gap-gutter-sm rounded overflow-hidden">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Chưa tìm thấy showroom phù hợp</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Vui lòng thử chọn lại Tỉnh/Thành phố hoặc xóa từ khóa tìm kiếm.</span>
+            </div>
+          </div>
+
+          <!-- Cột phải: Bản đồ Việt Nam tương tác lớn với ghim vàng đồng & zoom chi tiết -->
+          <div class="lg:col-span-6 lg:sticky lg:top-24 flex flex-col gap-gutter-md">
+            <div class="relative aspect-[3/4] w-full overflow-hidden border border-outline-variant bg-surface-container-low rounded">
+
+              <!-- Thanh điều khiển góc trên bản đồ -->
+              <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between gap-gutter-sm pointer-events-none">
+                <div class="bg-surface/95 border border-outline-variant px-gutter-md py-gutter-xs pointer-events-auto flex items-center gap-gutter-sm rounded overflow-hidden">
+                  <span class="w-2.5 h-2.5 rounded-full bg-accent border border-primary shrink-0" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-on-surface">
+                    Bản đồ Showroom Việt Nam
+                  </span>
+                </div>
+
+                <button type="button" id="map-reset-zoom" class="btn-luxury btn-luxury-primary hidden pointer-events-auto inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-primary text-on-primary border border-accent">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">zoom_out_map</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Thu nhỏ toàn cảnh</span>
+                </button>
+              </div>
+
+              <!-- Khung bản đồ có khả năng zoom mượt về vị trí ghim -->
+              <div id="map-stage" class="relative w-full h-full will-change-transform" style="transform-origin: 50% 50%; transform: translate3d(0%, 0%, 0) scale(1); transition: transform 1400ms cubic-bezier(0.22, 1, 0.36, 1);">
+                <img src="assets/images/showroom-vietnam-map.webp" alt="Bản đồ Việt Nam hiển thị vị trí các Showroom và Đại lý Vân Sơn Atelier cùng đảo Phú Quốc, các đảo phía Nam và hai quần đảo Hoàng Sa, Trường Sa" class="w-full h-full object-cover select-none">
+
+                <!-- Nhãn nhỏ chỉ đúng vị trí Đảo Phú Quốc -->
+                <div style="left: 34.1%; top: 75.8%;" class="absolute -translate-x-full -translate-y-1/2 z-10 pointer-events-none flex items-center">
+                  <span class="font-body text-[9px] font-normal text-on-surface-variant bg-surface/90 px-1.5 py-0.5 border border-outline-variant whitespace-nowrap rounded-sm">
+                    Đảo Phú Quốc
+                  </span>
+                  <span class="w-2.5 h-px bg-outline shrink-0" aria-hidden="true"></span>
+                </div>
+
+                <!-- Nhãn hai quần đảo Hoàng Sa & Trường Sa -->
+                <div style="left: 82%; top: 41%;" class="absolute -translate-x-1/2 -translate-y-1/2 z-10 pointer-events-none flex flex-col items-center">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant bg-surface/90 px-gutter-xs py-gutter-xs border border-outline-variant whitespace-nowrap">
+                    Quần đảo Hoàng Sa
+                  </span>
+                </div>
+
+                <div style="left: 81%; top: 86%;" class="absolute -translate-x-1/2 -translate-y-1/2 z-10 pointer-events-none flex flex-col items-center">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant bg-surface/90 px-gutter-xs py-gutter-xs border border-outline-variant whitespace-nowrap">
+                    Quần đảo Trường Sa
+                  </span>
+                </div>
+
+                <!-- Các điểm ghim vị trí showroom màu vàng đồng sang trọng (chấm tròn đặt đúng tọa độ) -->
+                <button type="button" data-pin-id="hn-hoankiem" aria-label="Xem vị trí Vân Sơn Atelier Hoàn Kiếm, Hà Nội" style="left: 48.5%; top: 20.5%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-5 h-5 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                  </span>
+                  <span class="pin-label absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-surface/95 border border-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                    Hà Nội · Hoàn Kiếm
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="hn-caugiay" aria-label="Xem vị trí Đại lý Kiến Trúc An Phát, Cầu Giấy" style="left: 46.5%; top: 20%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-4 h-4 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="pin-label hidden absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-primary text-on-primary border border-accent px-gutter-sm py-gutter-xs font-mono text-mono-sm whitespace-nowrap" data-secondary-pin="true">
+                    Hà Nội · Cầu Giấy
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="dn-haichau" aria-label="Xem vị trí Showroom Đà Nẵng Atelier" style="left: 60%; top: 47.5%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-5 h-5 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                  </span>
+                  <span class="pin-label absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-surface/95 border border-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                    Đà Nẵng · Hải Châu
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="hcm-thaodien" aria-label="Xem vị trí Vân Sơn Atelier Thảo Điền, TP.HCM" style="left: 54.5%; top: 75.5%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-20 group flex items-center justify-center">
+                  <span class="pin-pulse absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-5 h-5 rounded-full bg-primary border-2 border-accent ring-4 ring-accent/40 scale-125 shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125">
+                    <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+                  </span>
+                  <span class="pin-label absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-primary text-on-primary border border-accent px-gutter-sm py-gutter-xs font-mono text-mono-sm whitespace-nowrap">
+                    TP.HCM · Thảo Điền
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="hcm-q7" aria-label="Xem vị trí Showroom Phú Mỹ Hưng, Quận 7" style="left: 53.5%; top: 77%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-4 h-4 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="pin-label hidden absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-primary text-on-primary border border-accent px-gutter-sm py-gutter-xs font-mono text-mono-sm whitespace-nowrap" data-secondary-pin="true">
+                    TP.HCM · Quận 7
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="bd-thuanan" aria-label="Xem vị trí Trung tâm Kho vận Vân Sơn — Bình Dương" style="left: 55.6%; top: 73.2%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-4 h-4 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="pin-label hidden absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-primary text-on-primary border border-accent px-gutter-sm py-gutter-xs font-mono text-mono-sm whitespace-nowrap" data-secondary-pin="true">
+                    Bình Dương · Kho trung tâm
+                  </span>
+                </button>
+
+                <button type="button" data-pin-id="ct-ninhkieu" aria-label="Xem vị trí Đại lý Ủy Quyền Tây Đô, Cần Thơ" style="left: 48%; top: 82%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 z-10 group flex items-center justify-center">
+                  <span class="pin-pulse hidden absolute -inset-2 rounded-full border-2 border-accent bg-accent/30 animate-ping pointer-events-none" aria-hidden="true"></span>
+                  <span class="pin-dot relative w-5 h-5 rounded-full bg-accent border-2 border-surface shadow-sm flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-125">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                  </span>
+                  <span class="pin-label absolute left-full ml-2 top-1/2 -translate-y-1/2 pointer-events-none bg-surface/95 border border-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                    Cần Thơ · Ninh Kiều
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Thẻ thông tin chi tiết showroom đang chọn kèm link Google Maps -->
+            <div id="map-detail-card" class="bg-surface-container-low border border-primary p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+                  <span id="map-card-city" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-antique-gold-text">
+                    TP. HỒ CHÍ MINH · TP. THỦ ĐỨC
+                  </span>
+                </div>
+                <h3 id="map-card-name" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
+                  Vân Sơn Atelier Thảo Điền
+                </h3>
+                <div class="flex flex-col gap-0.5">
+                  <p id="map-card-address" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    42 Xuân Thủy, Phường An Khánh, TP. Hồ Chí Minh
+                  </p>
+                  <p id="map-card-old-address" class="font-body text-[12px] font-light text-on-surface-variant">
+                    Địa chỉ cũ: 42 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP.HCM
+                  </p>
+                </div>
+                <span id="map-card-hours" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+                  08:00 – 19:30 · 028 3898 6889
+                </span>
+              </div>
+
+              <div class="flex flex-row sm:flex-col gap-gutter-sm shrink-0">
+                <a id="map-card-gmaps" href="https://www.google.com/maps/search/?api=1&amp;query=42+Xuan+Thuy+Thao+Dien+Thu+Duc+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-primary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 bg-primary border border-primary text-on-primary uppercase tracking-wider whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">map</span>
+                  <span class="font-body text-[11px] font-medium">Google Maps</span>
+                </a>
+                <button type="button" id="map-zoom-toggle" class="btn-luxury btn-luxury-secondary inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 border border-outline-variant bg-surface text-on-surface uppercase tracking-wider whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                  <span class="font-body text-[11px] font-medium">Phóng to</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+<footer id="dai-ly" class="bg-primary text-on-primary border-t border-antique-gold">
+      <div id="lien-he" class="max-w-[1320px] mx-auto px-gutter-lg md:px-page-margin py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary tracking-wider uppercase">Vân Sơn Atelier</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Nghệ thuật sơn kiến trúc Việt Nam</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm text-outline-variant mt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Showroom TP.HCM: 42 Xuân Thủy, Thảo Điền</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Showroom Hà Nội: 18 Lý Thường Kiệt, Hoàn Kiếm</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">call</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">1900 6889 — 090 388 6889</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-md shrink-0" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">atelier@vansonpaint.vn</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">Đăng ký trở thành đại lý</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline-variant text-pretty">
+              Nhận bộ mẫu vật liệu thực tế, chính sách chiết khấu showroom và hỗ trợ kỹ thuật pha màu từ đội ngũ Vân Sơn.
+            </p>
+            <form id="dealer-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input id="dealer-email" type="text" aria-label="Email hoặc số điện thoại liên hệ" placeholder="Số điện thoại hoặc Email..." class="flex-1 bg-surface text-on-surface border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md rounded-sm focus:border-accent focus:ring-0">
+              <button type="submit" class="btn-luxury btn-luxury-accent px-gutter-lg py-gutter-sm bg-accent border border-accent text-on-accent rounded-sm uppercase tracking-widest shrink-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Đăng ký</span>
+              </button>
+            </form>
+            <p id="dealer-feedback" class="hidden font-body text-body-md text-accent" role="status"></p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-md md:items-end md:text-right">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">Tư vấn trực tiếp</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline-variant text-pretty">
+              Kết nối chuyên gia phối màu &amp; nhận bảng giá dự toán nhanh qua Zalo Official Account.
+            </p>
+            <a href="https://zalo.me/19006889" target="_blank" rel="noopener noreferrer" class="btn-luxury btn-luxury-outline inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md border border-accent text-accent rounded-sm uppercase tracking-widest overflow-hidden">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Kết nối Zalo OA</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-outline-variant">
+          <span data-design-text-token="body-md" class="font-body text-body-md">© 2026 Vân Sơn Atelier. Bảo lưu mọi quyền.</span>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="bao-hanh.html" class="hover:text-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest">Chính sách bảo hành</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<button id="back-to-top-btn" type="button" aria-label="Lên đầu trang" title="Lên đầu trang" class="btn-luxury btn-luxury-primary fixed bottom-7 right-7 z-40 w-11 h-11 bg-primary/95 text-on-primary rounded-sm flex items-center justify-center backdrop-blur-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+</button>
+
+  <script src="assets/js/product-data.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/showroom-dai-ly.js" defer></script>
+</body>
+</html>
